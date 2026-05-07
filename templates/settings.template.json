@@ -1,0 +1,21 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://localhost:8082",
+    "ANTHROPIC_AUTH_TOKEN": "freecc",
+    "ANTHROPIC_MODEL": "anthropic/nvidia_nim/moonshotai/kimi-k2.6",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "anthropic/nvidia_nim/deepseek-ai/deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "anthropic/nvidia_nim/z-ai/glm-5.1",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "anthropic/nvidia_nim/moonshotai/kimi-k2.6"
+  },
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Search(*)",
+      "Edit(*)",
+      "Write(*)",
+      "Bash(*)"
+    ]
+  },
+  "model": "opus",
+  "effortLevel": "high"
+}

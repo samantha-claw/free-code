@@ -1,0 +1,1 @@
+"""Free-Code: One-command free Claude Code proxy."""
